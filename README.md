@@ -2,6 +2,13 @@
 
 Este repositório contém a implementação de dois modelos fundamentais de listas em Java, desenvolvidos para fins de estudo sobre organização de dados e eficiência de algoritmos.
 
+## Participantes na implementação
+- João Victor Ferro
+- Pietro Filla
+- Fernando Ancioto
+- João Pedro Raizer
+- Gabriel Patriota
+
 ## 🚀 Sobre o Projeto
 
 O objetivo deste projeto foi implementar uma interface comum (`ListaOperacoes`) através de duas abordagens distintas:
